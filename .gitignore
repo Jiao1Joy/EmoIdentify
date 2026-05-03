@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model files (large)
+*.npy
+*.pth
+*.pt
+*.h5
+*.pkl
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test images
+test/
+*.jpg
+*.png
+*.jpeg
+*.gif
+*.bmp
